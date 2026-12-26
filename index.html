@@ -219,6 +219,35 @@ footer span{color:var(--red)}
 .hero-books .hero-book-img{height:clamp(150px,18vw,300px)!important;width:auto;aspect-ratio:2/3;max-height:none}
 .hero-content{padding-bottom:104px}.card-badge+.card-badge{left:38px}
 @media(max-width:700px){.hero{height:auto;min-height:440px;max-height:none}.hero-content{padding-top:86px}.hero-books{opacity:.38}}
+.map-lead{font:400 clamp(38px,6.4vw,82px)/1 'Bebas Neue',sans-serif;letter-spacing:1.5px;max-width:14em;text-wrap:balance;margin:0 0 16px}
+.map-body{font-size:clamp(17px,2vw,20px);line-height:1.55;color:#d8d8d8;max-width:44em}
+.map-box{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;margin-top:16px;align-items:start}.map-box svg{width:100%;aspect-ratio:11/7;background:#0f0f0f;border:1px solid var(--border);border-radius:10px;display:block;touch-action:manipulation}
+#mapSvg [data-t],#mapSvg [data-b]{cursor:pointer}#mapSvg text{text-anchor:middle;font-family:Inter,sans-serif;fill:#fff;pointer-events:none}#mapSvg .hl{font-weight:700;paint-order:stroke;stroke:#0f0f0f;stroke-width:4px;stroke-linejoin:round}#mapSvg .hn{font-weight:700}
+#mapPanel{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:18px;min-height:150px}.mp-h{font-size:17px;font-weight:700;line-height:1.3;margin-bottom:6px}.mp-l{max-height:360px;overflow:auto;margin-top:12px}.mp-l button{display:flex;width:100%;gap:10px;justify-content:space-between;background:none;border:0;border-top:1px solid var(--border);color:#ddd;font:500 13px/1.35 Inter;padding:9px 0;text-align:start;cursor:pointer}.mp-l em{font-style:normal;color:var(--gold);font-size:11px;white-space:nowrap}.mp-b{display:grid;grid-template-columns:70px 1fr;gap:14px;margin-bottom:12px}
+.eras{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:26px 22px}.era{border-top:3px solid var(--red);padding-top:14px}.era-w{font-size:13px;color:#aaa;font-weight:600}.era-q{font-size:18px;font-weight:700;line-height:1.3;margin:6px 0 8px}.era-b{margin-top:14px;display:grid;gap:8px}.era-b div{display:grid;grid-template-columns:1fr auto;font-size:12px;color:#bbb;gap:3px 8px}.era-b span{grid-column:1/3}.era-b i{height:7px;border-radius:2px;align-self:center}.era-b em{font-style:normal;color:#ddd}
+.mq{padding:30px 0;border-top:1px solid var(--border)}.mq h4{font-size:clamp(21px,2.8vw,28px);line-height:1.25;font-weight:700;margin-bottom:16px;text-wrap:balance}.mq-w{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:start;margin-bottom:22px}.mq-w p{font-size:15.5px;max-width:58ch}.mq .cmp-cv{margin:0}.cmp-cv>.mq-b{width:66px!important;background:none;border:0;padding:0;cursor:pointer}
+.recs,.gaps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:16px}.rec{background:var(--bg2);border-radius:10px;padding:18px;border:1px solid var(--border)}.rec-l{color:var(--c);font-size:13px;font-weight:700;margin-bottom:8px}.rec-t{font:400 26px/1.05 'Bebas Neue',sans-serif;letter-spacing:.5px}.rec-a{font-size:13px;color:#a3a3a3;margin:4px 0 10px}.rec-n{font-size:13px;color:#fff;font-weight:600;margin-top:10px}.rec a{display:inline-block;margin-top:12px;font-size:13px;color:#ccc}
+@media(max-width:860px){.map-box{grid-template-columns:1fr}}@media(max-width:640px){.map-box svg{aspect-ratio:2/3}.mq-w{grid-template-columns:1fr;gap:14px}}
+nav{background:rgba(20,20,20,.97)!important;border-bottom:1px solid #333;padding:14px 4%!important;gap:22px!important}
+.nav-links{gap:6px;flex:1;overflow:visible!important;padding:0}
+.nav-link{background:none;border:0;border-bottom:3px solid transparent;color:#d6d6d6;font:600 16px/1.2 Inter,sans-serif;padding:10px 11px;border-radius:6px 6px 0 0}
+.nav-link i{font-style:normal;margin-right:7px}.nav-link u{text-decoration:none}.nav-link s{display:none}.nav-link.active{color:#fff;background:#2b2b2b;border-bottom-color:var(--red)}.nav-link:hover{color:#fff;background:#262626}
+.nav-link:focus-visible{outline:3px solid #fff}.nav-me{font-size:15px}
+html{scroll-padding-top:90px}
+@media(max-width:1240px){nav{flex-wrap:wrap;gap:8px 16px!important;padding:12px 4% 0!important}.nav-links{flex:1 0 100%;justify-content:space-between}.hero-content{padding-top:120px}.cmp{padding-top:150px}html{scroll-padding-top:130px}}
+@media(max-width:900px){.nav-link{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:14px;line-height:1.15;padding:7px 2px 8px;text-align:center;white-space:normal}.nav-link i{margin:0;font-size:21px}.nav-link u{display:none}.nav-link s{display:inline;text-decoration:none}.nav-me span{display:inline!important}.hero-content{padding-top:150px}.cmp{padding-top:165px}html{scroll-padding-top:145px}}
+@media(max-width:430px){.nav-link{font-size:13px}}
+#mapAnalysis .analysis{padding:0;margin-top:70px;background:none}
+.analysis-card.evo{margin-bottom:32px}
+.evo-legend{display:flex;flex-wrap:wrap;gap:6px 8px;margin-bottom:26px}.evo-k{display:flex;align-items:center;gap:8px;background:none;border:1px solid transparent;border-radius:20px;color:#ddd;font:500 14px Inter,sans-serif;padding:7px 11px;cursor:pointer}.evo-k:hover,.evo-k.on{border-color:#666}.evo-k i{width:12px;height:12px;border-radius:3px}
+.evo-plot{position:relative;height:300px;margin:0 0 0 24px;border-bottom:1px solid #666}.evo-t{position:absolute;left:0;right:0;border-top:1px solid #303030}.evo-t span{position:absolute;right:100%;transform:translateY(-50%);padding-right:7px;font-size:12px;color:#9c9c9c}
+.evo-bars{position:absolute;inset:0;display:flex;align-items:stretch;gap:clamp(2px,.7vw,10px)}.evo-c{flex:1;min-width:0;background:none;border:0;padding:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:0;cursor:pointer}.evo-c:disabled{cursor:default}.evo-c b{font:600 12px Inter,sans-serif;color:#efefef;margin-bottom:5px}
+.evo-c i{display:block;width:100%;max-width:46px;border-top:2px solid var(--bg2);background-clip:padding-box!important}.evo-c b+i{border-radius:5px 5px 0 0}.evo-c.on,.evo-c:not(:disabled):hover{background:#ffffff12}
+.evo-years{display:flex;gap:clamp(2px,.7vw,10px);margin:7px 0 0 24px}.evo-years span{flex:1;min-width:0;text-align:center;font-size:12px;color:#b5b5b5}
+.evo-l{display:flex;gap:10px;overflow-x:auto;padding:6px 0 10px}.evo-l button{flex:0 0 74px;background:none;border:0;padding:0;cursor:pointer}
+.evo-tb{border-collapse:collapse;font-size:13px;color:#ccc;margin-top:10px}.evo-tb th,.evo-tb td{padding:7px 12px;border-bottom:1px solid #333;text-align:right;white-space:nowrap}.evo-tb th:first-child,.evo-tb td:first-child{text-align:left}
+@media(max-width:640px){.evo-years .odd{visibility:hidden}.evo-plot{height:240px}.evo-years span{overflow:visible;font-size:11px}}
+.evo-plot{margin-top:30px}.evo-c i,.evo-c b{flex:none}
 </style>
 </head>
 <body>
@@ -226,12 +255,13 @@ footer span{color:var(--red)}
 <nav>
   <div class="nav-logo">My Bookshelf</div>
   <div class="nav-me"><img id="readerPhoto" alt=""><span id="readerName"></span></div>
-  <div class="nav-links">
-    <div class="nav-link active" onclick="nav('rows')">Home</div>
-    <div class="nav-link" onclick="nav('wtr-section')">📚 Want to Read</div>
-    <div class="nav-link" onclick="nav('partial-section')">📖 In Progress</div>
-    <div class="nav-link" onclick="nav('analysis')">Analysis</div>
-    <div class="nav-link" id="navCompare" onclick="location.hash='compare'">⇄ Compare Me and Another Reader</div>
+  <div class="nav-links" role="navigation">
+    <button class="nav-link active" onclick="nav('rows')"><i>🏠</i><span>Home</span></button>
+    <button class="nav-link" onclick="nav('wtr-section')"><i>📚</i><span>Want to Read</span></button>
+    <button class="nav-link" onclick="nav('partial-section')"><i>📖</i><span>In Progress</span></button>
+    <button class="nav-link" id="navAna" onclick="nav('analysis')"><i>📊</i><span>Analysis</span></button>
+    <button class="nav-link" id="navMap" onclick="location.hash='map-'+(READER?.id||'yasser')"><i>🧠</i><span>Reading Map</span></button>
+    <button class="nav-link" id="navCompare" onclick="location.hash='compare'"><i>⇄</i><span>Compare<u> Me and Another Reader</u></span></button>
   </div>
 </nav>
 
@@ -297,14 +327,16 @@ footer span{color:var(--red)}
   <div class="analysis-title">Your Reading <span style="color:var(--red)">Universe</span></div>
   <div class="analysis-sub">A deep dive into your reading habits across time</div>
   <div class="stats-row" id="statsRow"></div>
+  <div class="analysis-card evo"><div class="analysis-card-title">Reading Through Time</div>
+    <div class="evo-legend" id="evoLegend" role="group" aria-label="Categories"></div>
+    <div class="evo-plot" id="evoPlot"></div><div class="evo-years" id="evoYears" aria-hidden="true"></div>
+    <div id="evoPanel" aria-live="polite" style="margin-top:20px"></div>
+    <p class="cmp-t" style="font-size:13px;color:#999;margin-top:12px" id="evoNote"></p>
+    <details style="margin-top:8px"><summary style="cursor:pointer;font-size:13px;color:#bbb">Show as a table</summary><div style="overflow-x:auto"><table class="evo-tb" id="evoTable"></table></div></details></div>
   <div class="analysis-grid">
     <div class="analysis-card">
       <div class="analysis-card-title">Books by Category</div>
       <div class="cat-list" id="catList"></div>
-    </div>
-    <div class="analysis-card">
-      <div class="analysis-card-title">Reading Through Time</div>
-      <div class="year-bars" id="yearBars"></div>
     </div>
     <div class="analysis-card">
       <div class="analysis-card-title">Rating Distribution</div>
@@ -318,6 +350,20 @@ footer span{color:var(--red)}
 </div>
 
 </div>
+<!-- READING MAP -->
+<main class="cmp" id="mapView" hidden>
+  <p class="map-lead" id="mapLead"></p><p class="map-body" id="mapBody"></p>
+  <h3 class="cmp-h">The <span>Map</span></h3>
+  <div id="mapShow" style="display:flex;gap:8px;flex-wrap:wrap"><button class="shelf-sort-btn active" onclick="mapToggle('read',this)">● Finished</button><button class="shelf-sort-btn active" onclick="mapToggle('now',this)">○ In progress</button><button class="shelf-sort-btn active" onclick="mapToggle('want',this)">◌ Want to read</button></div>
+  <div class="map-box"><svg id="mapSvg" onclick="mapTap(event)" onkeydown="if(event.key==='Enter')mapTap(event)" role="group" aria-label="Map of books and the subjects they connect"></svg><div id="mapPanel" aria-live="polite"></div></div>
+  <h3 class="cmp-h">Your <span>Taste</span></h3><div class="analysis-grid" id="mapTaste"></div>
+  <h3 class="cmp-h">Your <span>Journey</span></h3><div class="eras" id="mapEras"></div>
+  <p class="map-body" style="margin-top:30px" id="mapNext"></p><p class="cmp-t" style="margin-top:12px;font-size:13px;color:#999" id="mapEraNote"></p>
+  <h3 class="cmp-h">Questions You <span>Keep Asking</span></h3><p class="cmp-p" style="margin-bottom:20px">Each comes with three ways on: further in, the other side of the argument, and somewhere you wouldn’t normally look.</p><div id="mapQs"></div>
+  <h3 class="cmp-h">What’s <span>Missing</span></h3><div class="gaps" id="mapGaps"></div>
+  <div id="mapAnalysis"></div>
+  <p class="cmp-t" style="margin-top:40px;font-size:13px;color:#999">This is a reading of a bookshelf, not of a person. The counts come from the shelf itself. The interpretation was written by AI and may be wrong.</p>
+</main>
 <!-- COMPARE -->
 <main class="cmp" id="compareView" hidden>
   <div class="analysis-title">Compare Two <span style="color:var(--red)">Readers</span></div>
@@ -381,6 +427,7 @@ footer span{color:var(--red)}
 
 <script>const READERS={};</script>
 <script src="reader-yasser.js"></script>
+<script src="mind-yasser.js"></script>
 <script>
 // ==============================
 // READERS: one data file per reader (reader-yasser.js, …)
@@ -446,15 +493,17 @@ async function showReader(id){
     fillPickers();LIVE()?setupHero():useFallbackHero();buildRows();buildAnalysis();renderWTR();if(LIVE())loadWTRTrending();renderPartialBooks();
     el('chatBtn').style.display=LIVE()?'flex':'none';if(!LIVE())el('chatPanel').style.display='none';
   }
-  el('compareView').hidden=true;el('shelfView').hidden=false;
+  el('compareView').hidden=true;el('mapView').hidden=true;el('shelfView').hidden=false;el('navMap').style.display=r.mind?'':'none';el('navAna').style.display=r.mind?'none':'';if(el('analysis').parentNode!==el('shelfView'))el('shelfView').append(el('analysis'));
 }
 function route(){
   const h=decodeURIComponent(location.hash.slice(1)),m=h.match(/^compare(?:-(\w+)-(\w+))?$/);closeModal();closeShelf();
-  if(m){showCompare(m[1],m[2])}
+  const mp=h.match(/^map(?:-(\w+))?$/);
+  if(m){el('mapView').hidden=true;showCompare(m[1],m[2])}
+  else if(mp){el('compareView').hidden=true;showMap(mp[1])}
   else{const id=READERS[h]?.sprite?h:!h||!READER?'yasser':null;if(id){showReader(id);scrollTo(0,0)}}
-  document.querySelectorAll('.nav-link').forEach((n,i)=>n.classList.toggle('active',m?n.id==='navCompare':!i));
+  document.querySelectorAll('.nav-link').forEach((n,i)=>n.classList.toggle('active',m?n.id==='navCompare':mp?n.id==='navMap':!i));
 }
-function nav(sec){if(!el('compareView').hidden){location.hash=READER?.id||'yasser';setTimeout(()=>el(sec).scrollIntoView({behavior:'smooth'}),350)}else scrollToSection(sec)}
+function nav(sec){if(el('shelfView').hidden){location.hash=READER?.id||'yasser';setTimeout(()=>el(sec).scrollIntoView({behavior:'smooth'}),350)}else scrollToSection(sec)}
 // ==============================
 // COVERS DATA (embedded below)
 // ==============================
@@ -1036,17 +1085,7 @@ function buildAnalysis() {
     });
   }, 300);
 
-  // Year bars
-  const yearCounts = {};
-  BOOKS.filter(b=>b.year).forEach(b=>{yearCounts[b.year]=(yearCounts[b.year]||0)+1;});
-  const allYears = Object.keys(yearCounts).sort();
-  const maxY = Math.max(...Object.values(yearCounts));
-  document.getElementById('yearBars').innerHTML = allYears.map(y=>`
-    <div class="year-bar-col" title="${yearCounts[y]} books in ${y}">
-      <div class="year-bar-fill" style="height:${Math.round(yearCounts[y]/maxY*110)}px"></div>
-      <div class="year-bar-lbl">${y}</div>
-    </div>
-  `).join('');
+  buildEvolution();
 
   // Rating distribution
   const rateDist={1:0,2:0,3:0,4:0,5:0};
@@ -1449,7 +1488,7 @@ async function showCompare(a,b){
   const ids=Object.keys(READERS);
   a=READERS[a]?a:READER?.id||CA||'yasser';b=READERS[b]&&b!==a?b:ids.find(i=>i!==a);
   CA=a;CB=b;el('shelfView').hidden=true;el('compareView').hidden=false;el('chatBtn').style.display='none';el('chatPanel').style.display='none';
-  if(!READER){el('readerPhoto').src=READERS[a].photo||'';el('readerName').textContent=READERS[a].name}
+  if(!READER){const mm=!!READERS[a].mind;el('navMap').style.display=mm?'':'none';el('navAna').style.display=mm?'none':'';el('readerPhoto').src=READERS[a].photo||'';el('readerName').textContent=READERS[a].name}
   document.title='Compare readers · My Bookshelf';
   const cmpOne=!b;document.querySelector('.cmp-pick').hidden=cmpOne;if(cmpOne){el('cmpOut').innerHTML=`<p class="cmp-lead">${esc(READERS[a].name)} is the only reader here so far. Add yourself or a friend below to compare shelves.</p>`;document.querySelector('.cmp-add').open=true;scrollTo(0,0);return}
   for(const[s,v,o]of[['cmpA',a,b],['cmpB',b,a]]){el(s).innerHTML=ids.map(i=>`<option value="${i}" ${i===v?'selected':''}>${esc(READERS[i].name)}</option>`).join('');el(s+'Img').src=READERS[v].photo||PERSON}
@@ -1536,6 +1575,103 @@ async function addReader(e){e.preventDefault();const name=el('addName').value.tr
   catch(x){msg.textContent=x.message}}
 try{JSON.parse(localStorage.getItem('readers')||'[]').forEach(r=>READERS[r.id]=r)}catch(e){}
 addEventListener('error',e=>{const i=e.target;if(i.tagName==='IMG'&&i.dataset.t){const d=document.createElement('div');d.className='shelf-card-fallback';d.innerHTML=`<span style="font-size:11px;color:#aaa">${esc(bare(i.dataset.t))}</span>`;i.replaceWith(d)}},true);
+// ==============================
+// READING MAP: graph, taste, journey, questions
+// Numbers come from the shelf when the page opens; the written parts live in mind-<reader>.js
+// ==============================
+const LANES={deep:['Go deeper','#4da3ff'],turn:['Hear the other side','#ff5a62'],new:['Leave the comfort zone','#f5c518']};
+const THC={},spanEra=y=>y<2010?0:y<2019?1:y<2022?2:y<2024?3:4;
+let mapSel=null,mapShow={read:1,now:1,want:1},G=null;
+function mindBooks(){const m=READER.mind,o=[];
+  const add=(L,t,s,id)=>L.forEach(b=>{const g=t[b[id]];if(g)o.push({s,id:b[id],b,g:[...g].map?[].concat(g):g})});
+  add(BOOKS,m.read,'read','id');add(PARTIAL_BOOKS,m.now,'now','pid');add(WTR_BOOKS,m.want,'want','wid');return o}
+const mean=l=>l.length?l.reduce((a,b)=>a+b,0)/l.length:0;
+async function showMap(id){
+  await showReader(READERS[id]?.mind?id:READER?.mind?READER.id:Object.keys(READERS).find(k=>READERS[k].mind));
+  el('shelfView').hidden=true;el('mapView').hidden=false;el('mapAnalysis').append(el('analysis'));el('chatBtn').style.display='none';el('chatPanel').style.display='none';document.title='Reading Map · My Bookshelf';scrollTo(0,0);
+  const m=READER.mind,T=Object.keys(m.themes),all=mindBooks(),rd=all.filter(x=>x.s==='read');T.forEach((t,i)=>THC[t]=`hsl(${Math.round(i*360/T.length+8)} 68% 62%)`);
+  mapSel=null;mapShow={read:1,now:1,want:all.length>220?0:1};document.querySelectorAll('#mapShow button').forEach((b,i)=>b.classList.toggle('active',!!mapShow[['read','now','want'][i]]));
+  const isF=x=>x.g.some(t=>m.fiction.includes(t)),rt=l=>l.filter(x=>x.b.rating).map(x=>x.b.rating),F=rt(rd.filter(isF)),NF=rt(rd.filter(x=>!isF(x)));
+  const HP=rt(rd.filter(x=>isF(x)&&!/Harry Potter/.test(x.b.title)));
+  const n=(t,s)=>all.filter(x=>x.s===s&&x.g.includes(t)).length,yr=x=>x.b.year&&x.s==='read'&&!m.skip?.includes(x.id)?x.b.year:m.shelved[x.id];
+  const wantTop=[...T].sort((a,b)=>n(b,'want')-n(a,'want'))[0],late=rd.filter(x=>yr(x)>=2024),lateTop=[...T].sort((a,b)=>late.filter(x=>x.g.includes(b)).length-late.filter(x=>x.g.includes(a)).length)[0];
+  const fill={fic:`Fiction averages ${mean(F).toFixed(2)} stars from you, nonfiction ${mean(NF).toFixed(2)}. Take out Harry Potter and fiction still leads, at ${mean(HP).toFixed(2)}. Yet about two thirds of the books you finish are nonfiction.`,
+    plan:`${m.themes[wantTop]} is the biggest subject on your Want to Read list, with ${n(wantTop,'want')} books. What you’ve actually finished most since 2024 is ${m.themes[lateTop].toLowerCase()}, which has only ${n(lateTop,'want')} waiting.`};
+  el('mapLead').textContent=m.lead;el('mapBody').textContent=m.body;
+  el('mapTaste').innerHTML=m.taste.map(([t,x])=>`<div class="analysis-card"><div style="font-size:17px;font-weight:700;margin-bottom:8px">${esc(t)}</div><div class="cmp-t">${esc(x.replace(/\{(\w+)\}/g,(_,k)=>fill[k]))}</div></div>`).join('');
+  // journey
+  const cell=T.map(t=>m.eras.map((_,e)=>rd.filter(x=>x.g.includes(t)&&(m.eraOf?m.eraOf[x.id]:yr(x)?spanEra(yr(x)):-1)===e).length)),mx=Math.max(...cell.flat());
+  el('mapEras').innerHTML=m.eras.map(([w,q,x],e)=>{const top=T.map((t,i)=>[t,cell[i][e]]).filter(p=>p[1]).sort((a,b)=>b[1]-a[1]).slice(0,5);
+    return`<div class="era"><div class="era-w">${esc(w)}</div><div class="era-q">${esc(q)}</div><div class="cmp-t">${esc(x)}</div><div class="era-b">${top.map(([t,c])=>`<div><span>${esc(m.themes[t])}</span><i style="width:${c/mx*100}%;background:${THC[t]}"></i><em>${c}</em></div>`).join('')}</div></div>`}).join('');
+  el('mapNext').textContent=m.next;el('mapEraNote').textContent=m.eraNote;
+  // questions
+  const others=Object.values(READERS).filter(r=>r!==READER&&!r.imported);
+  const net=t=>{const k=nkey(t);for(const r of others){const b=r.books.find(b=>nkey(b.title)===k);if(b?.rating>=4)return`${r.name} gave it ${num(b.rating)} stars.`;if(r.wtr.some(b=>nkey(b.title)===k))return`Also on ${r.name}’s list.`}return''};
+  const mine=t=>WTR_BOOKS.some(b=>nkey(b.title)===nkey(t))?'Already on your list. ':'';
+  const rec=([l,t,a,w])=>`<div class="rec" style="--c:${LANES[l][1]}"><div class="rec-l">${LANES[l][0]}</div><div class="rec-t">${esc(t)}</div><div class="rec-a">${esc(a)}</div><div class="cmp-t">${esc(w)}</div>${mine(t)||net(t)?`<div class="rec-n">${esc(mine(t)+net(t))}</div>`:''}<a target="_blank" rel="noopener" href="https://www.goodreads.com/search?q=${encodeURIComponent(t+' '+a)}">Find on Goodreads</a></div>`;
+  el('mapQs').innerHTML=m.questions.map(x=>`<section class="mq"><h4>${esc(x.q)}</h4><div class="mq-w"><div class="cmp-cv">${x.b.map(i=>BOOKS[i]).map(b=>`<button class="mq-b" title="${esc(b.title)}" onclick="openModal(${b.id})">${cImg({t:b.title,src:COVERS[b.cover]})}</button>`).join('')}</div><p class="cmp-t">${esc(x.why)}</p></div><div class="recs">${x.r.map(rec).join('')}</div></section>`).join('');
+  el('mapGaps').innerHTML=m.gaps.map(([g,w,t,a,y])=>`<div><div style="font-size:17px;font-weight:700;margin-bottom:4px">${esc(g)}</div><p class="cmp-t" style="margin-bottom:14px;min-height:3.2em">${esc(w)}</p>${rec(['new',t,a,y])}</div>`).join('');
+  drawMap();
+}
+function layout(W,Hh){ // small force layout: subjects are anchors, books sit between the subjects they belong to
+  const m=READER.mind,T=Object.keys(m.themes),bk=mindBooks(),co={};
+  bk.forEach(x=>x.g.forEach(a=>x.g.forEach(b=>{if(a<b)co[a+b]=(co[a+b]||0)+1})));
+  const ord=['f','k','q','w','l','b','t','p','i','c','m','a','h'].filter(t=>m.themes[t]).concat(T.filter(t=>!'fkqwlbtpicmah'.includes(t)));
+  const hub={};ord.forEach((t,i)=>{const a=i/ord.length*6.283-1.57;hub[t]={t,x:W/2+Math.cos(a)*W*.3,y:Hh/2+Math.sin(a)*Hh*.3,n:bk.filter(x=>x.s==='read'&&x.g.includes(t)).length,vx:0,vy:0}});
+  let s=9;const rnd=()=>(s=(s*16807)%2147483647)/2147483647;
+  const B=bk.map(x=>{const h=x.g.map(t=>hub[t]);return{...x,h,x:mean(h.map(p=>p.x))+(rnd()-.5)*70,y:mean(h.map(p=>p.y))+(rnd()-.5)*70,r:(x.s==='read'?3.4+(x.b.rating||2)*.95:4.4)*(W<600?.82:1),vx:0,vy:0}}),H=Object.values(hub),k=Math.sqrt(W*Hh)/800;
+  for(let it=0;it<260;it++){const al=1-it/260;
+    for(let i=0;i<H.length;i++){const a=H[i];a.vx+=(W/2-a.x)*.004*al;a.vy+=(Hh/2-a.y)*.004*al;
+      for(let j=i+1;j<H.length;j++){const b=H[j],dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,want=(co[a.t<b.t?a.t+b.t:b.t+a.t]?165:235)*k,f=(d<want?(d-want)*.05:co[a.t<b.t?a.t+b.t:b.t+a.t]?(d-want)*.006:0)*al;a.vx+=dx/d*f;a.vy+=dy/d*f;b.vx-=dx/d*f;b.vy-=dy/d*f}}
+    for(let i=0;i<B.length;i++){const a=B[i];for(const h of a.h){const dx=h.x-a.x,dy=h.y-a.y,d=Math.hypot(dx,dy)||1,f=(d-(a.h.length>1?62:46)*k)*.07/a.h.length;a.vx+=dx/d*f;a.vy+=dy/d*f}
+      for(const h of H){const dx=a.x-h.x,dy=a.y-h.y,d=Math.hypot(dx,dy)||1,mn=30*k+a.r;if(d<mn){a.vx+=dx/d*(mn-d)*.4;a.vy+=dy/d*(mn-d)*.4}}
+      for(let j=i+1;j<B.length;j++){const b=B[j],dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||.1,mn=a.r+b.r+3;if(d<mn){const f=(mn-d)*.3;a.vx-=dx/d*f;a.vy-=dy/d*f;b.vx+=dx/d*f;b.vy+=dy/d*f}}}
+    for(const p of[...H,...B]){p.x+=p.vx;p.y+=p.vy;p.vx*=.55;p.vy*=.55;const e=p.t?46*k+12:8;p.x=Math.max(e,Math.min(W-e,p.x));p.y=Math.max(e*.7,Math.min(Hh-e*.7,p.y))}}
+  const all=[...H,...B],x0=Math.min(...all.map(p=>p.x)),x1=Math.max(...all.map(p=>p.x)),y0=Math.min(...all.map(p=>p.y)),y1=Math.max(...all.map(p=>p.y)),px=W<600?34:70,py=W<600?26:40;
+  all.forEach(p=>{p.x=px+(p.x-x0)/(x1-x0)*(W-2*px);p.y=py+(p.y-y0)/(y1-y0)*(Hh-2*py-24)});
+  return{W,Hh,H,B,k}}
+function drawMap(){const m=READER.mind,sm=el('mapSvg').clientWidth<600,W=sm?400:1100,Hh=sm?600:700;if(!G||G.id!==READER.id||G.W!==W)G={...layout(W,Hh),id:READER.id};
+  const on=x=>mapShow[x.s]&&(!mapSel||(mapSel.t?x.g.includes(mapSel.t):x===mapSel)),near=t=>!mapSel||(mapSel.t?t===mapSel.t||G.B.some(x=>x.g.includes(t)&&x.g.includes(mapSel.t)&&mapShow[x.s]):mapSel.g.includes(t));
+  el('mapSvg').setAttribute('viewBox',`0 0 ${W} ${Hh}`);
+  const V=G.B.filter(x=>mapShow[x.s]);
+  el('mapSvg').innerHTML=V.map(x=>x.h.map(h=>`<line x1="${x.x.toFixed(1)}" y1="${x.y.toFixed(1)}" x2="${h.x.toFixed(1)}" y2="${h.y.toFixed(1)}" stroke="${THC[h.t]}" stroke-opacity="${mapSel?(on(x)?.55:.04):.2}"/>`).join('')).join('')+
+   V.map(x=>`<circle data-b="${G.B.indexOf(x)}" cx="${x.x.toFixed(1)}" cy="${x.y.toFixed(1)}" r="${x.r.toFixed(1)}" fill="${x.s==='read'?THC[x.g[0]]:'#141414'}" stroke="${THC[x.g[0]]}" stroke-width="1.6" ${x.s==='want'?'stroke-dasharray="2 2"':''} opacity="${on(x)?1:.12}"><title>${esc(x.b.title)}</title></circle>`).join('')+
+   G.H.map(h=>{const r=(9+Math.sqrt(h.n)*3.6)*(sm?.72:1),w=m.themes[h.t].split(' & ');const o=near(h.t)?1:.2,fs=sm?11.5:14;return`<g data-t="${h.t}" tabindex="0" role="button" aria-label="${esc(m.themes[h.t])}" opacity="${o}"><circle cx="${h.x}" cy="${h.y+fs*.7}" r="${r+fs*1.5}" fill="transparent"/><circle cx="${h.x}" cy="${h.y}" r="${r}" fill="#141414" stroke="${THC[h.t]}" stroke-width="3"/><text x="${h.x}" y="${h.y+fs*.36}" class="hn" font-size="${fs}">${h.n}</text><text x="${h.x}" y="${h.y+r+fs+1}" class="hl" font-size="${fs}">${w.map((s,i)=>`<tspan x="${h.x}" dy="${i?fs*1.05:0}">${esc(s)}${!i&&w[1]?' &amp;':''}</tspan>`).join('')}</text></g>`}).join('');
+  const P=el('mapPanel');
+  if(!mapSel){const top=[...G.H].sort((a,b)=>b.n-a.n).slice(0,3);P.innerHTML=`<div class="mp-h">Tap a subject or a book</div><p class="cmp-t">Each large ring is a subject, with the number of books you’ve finished in it. Books sit between the subjects they connect, and bigger dots mean higher ratings.</p><p class="cmp-t" style="margin-top:10px">Heaviest: ${list(top.map(h=>`<b>${esc(m.themes[h.t])}</b>`))}.</p>`}
+  else if(mapSel.t){const t=mapSel.t,A=G.B.filter(x=>x.g.includes(t)),c=s=>A.filter(x=>x.s===s),r=c('read').filter(x=>x.b.rating).map(x=>x.b.rating);const L={};c('read').forEach(x=>x.g.forEach(u=>u!==t&&(L[u]=(L[u]||0)+1)));const lk=Object.entries(L).sort((a,b)=>b[1]-a[1]).slice(0,2);
+    P.innerHTML=`<div class="mp-h" style="color:${THC[t]}">${esc(m.themes[t])}</div><p class="cmp-t">${c('read').length} finished, ${c('now').length} in progress, ${c('want').length} waiting.${r.length?` You rate it ${mean(r).toFixed(1)} on average.`:''}${lk.length?` It connects most to ${list(lk.map(l=>`<b>${esc(m.themes[l[0]])}</b>`))}.`:''}</p><div class="mp-l">${A.filter(x=>mapShow[x.s]).sort((a,b)=>(b.b.rating||0)-(a.b.rating||0)).map(x=>`<button onclick="openMapBook(${G.B.indexOf(x)})" dir="auto"><span>${esc(bare(x.b.title))}</span><em>${x.s==='read'?(x.b.rating?'★'.repeat(x.b.rating):''):x.s==='now'?'Reading':'Want'}</em></button>`).join('')}</div>`}
+  else{const x=mapSel;P.innerHTML=`<div class="mp-b">${cImg({t:x.b.title,src:COVERS[x.b.cover]})}<div><div class="mp-h" dir="auto">${esc(bare(x.b.title))}</div><p class="cmp-t">${esc(x.b.author)}</p><p style="font-size:14px;margin:4px 0">${x.s==='read'?st(x.b.rating):x.s==='now'?'In progress':'Want to read'}</p></div></div><p class="cmp-t">${x.g.length>1?`This one ties together ${list(x.g.map(t=>`<b style="color:${THC[t]}">${esc(m.themes[t])}</b>`))}.`:`Sits in <b style="color:${THC[x.g[0]]}">${esc(m.themes[x.g[0]])}</b>.`}</p><button class="shelf-sort-btn" style="margin-top:12px" onclick="openMapBook(${G.B.indexOf(x)})">Open book</button>`}
+}
+function openMapBook(i){const x=G.B[i];x.s==='read'?openModal(x.id):x.s==='now'?openPartialModal(x.id):openWTRModal(x.id)}
+function mapTap(e){const t=e.target.closest('[data-t]'),b=e.target.closest('[data-b]');mapSel=t?(mapSel?.t===t.dataset.t&&!mapSel.b?null:{t:t.dataset.t}):b?G.B[+b.dataset.b]:null;drawMap()}
+function mapToggle(k,b){mapShow[k]^=1;b.classList.toggle('active',!!mapShow[k]);drawMap()}
+let mapT;addEventListener('resize',()=>{clearTimeout(mapT);mapT=setTimeout(()=>{if(!el('mapView').hidden)drawMap()},200)});
+// ==============================
+// READING THROUGH TIME: books finished per year, split by category
+// ==============================
+const EVO_COL=['#338ced','#e76624','#00a888','#d28e05','#e24d8b','#0aac23','#9887ef','#eb6263'];
+const EVO_CATS={yasser:[['Fiction & fantasy',c=>/Fiction|Classic/.test(c)],['Persian literature & thought',c=>/^Persian/.test(c)],['Mind & self',c=>/Psychology/.test(c)],['Science',c=>/^Science/.test(c)],['Power & society',c=>/Politics|History|Economics/.test(c)],['Technology & work',c=>/Technology|Academic/.test(c)],['Philosophy & creativity',c=>/Philosophy|Art/.test(c)],['Lives',c=>/Biography/.test(c)]]};
+const GEN=['Classics & literary fiction','Science fiction','Fantasy','Nonfiction & ideas','Thrillers & mysteries','Children’s & young adult','Romance & gothic','Persian literature & thought'];
+const evoCats=()=>EVO_CATS[READER.id]||GEN.map(g=>[g]);
+let evoSel=null,evoCat=null;
+const evoOf=b=>!EVO_CATS[READER.id]?GEN.indexOf(GENRE(b)):EVO_CATS[READER.id].findIndex(([,f])=>f(b.cat==='Science Fiction'&&READER.id==='yasser'?'Fiction':b.cat));
+function buildEvolution(){evoSel=evoCat=null;drawEvolution()}
+function drawEvolution(){
+  const C=evoCats(),D=BOOKS.filter(b=>b.year),y0=Math.min(...D.map(b=>b.year)),y1=Math.max(...D.map(b=>b.year)),Y=[];for(let y=y0;y<=y1;y++)Y.push(y);
+  const by=y=>D.filter(b=>b.year===y),mx=Math.max(...Y.map(y=>by(y).length)),step=mx>24?10:mx>8?4:2,ticks=[];for(let t=step;t<=mx;t+=step)ticks.push(t);
+  const dim=i=>evoCat!==null&&evoCat!==i;
+  el('evoLegend').innerHTML=C.map(([n],i)=>`<button class="evo-k${evoCat===i?' on':''}" aria-pressed="${evoCat===i}" onclick="evoCat=evoCat===${i}?null:${i};drawEvolution()" style="opacity:${dim(i)?.45:1}"><i style="background:${EVO_COL[i]}"></i>${esc(n)}</button>`).join('');
+  el('evoPlot').innerHTML=ticks.map(t=>`<div class="evo-t" style="bottom:${t/mx*100}%"><span>${t}</span></div>`).join('')+`<div class="evo-bars">${Y.map(y=>{const l=by(y);return`<button class="evo-c${evoSel===y?' on':''}" ${l.length?'':'disabled'} aria-label="${y}: ${l.length} books" onclick="evoSel=evoSel===${y}?null:${y};drawEvolution()">${l.length?`<b>${l.length}</b>`:''}${C.map((c,i)=>{const n=l.filter(b=>evoOf(b)===i);return n.length?`<i title="${y}, ${esc(c[0])}: ${n.length}" style="height:${n.length/mx*100}%;background:${EVO_COL[i]};opacity:${dim(i)?.14:1}"></i>`:''}).reverse().join('')}</button>`}).join('')}</div>`;
+  el('evoYears').innerHTML=Y.map((y,i)=>`<span class="${Y.length>14&&(y1-y)%2?'odd':''}">${Y.length>8?'’'+String(y).slice(2):y}</span>`).join('');
+  const P=el('evoPanel');
+  if(evoSel||evoCat!==null){const l=D.filter(b=>(!evoSel||b.year===evoSel)&&(evoCat===null||evoOf(b)===evoCat)).sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+    P.innerHTML=`<div class="mp-h">${[evoCat!==null?esc(C[evoCat][0]):'',evoSel||''].filter(Boolean).join(', ')}: ${l.length} book${l.length===1?'':'s'}</div><div class="evo-l">${l.map(b=>`<button onclick="openModal(${b.id})" title="${esc(b.title)}">${cImg({t:b.title,src:COVERS[b.cover]})}</button>`).join('')}</div>`}
+  else{const lead=y=>{const n=C.map((c,i)=>by(y).filter(b=>evoOf(b)===i).length),m=Math.max(...n);const w=C.filter((c,i)=>n[i]===m).map(c=>c[0]);return w.length>2?'an even mix':w.join(' and ')};const full=Y.filter(y=>by(y).length>=3).slice(-5);
+    P.innerHTML=`<p class="cmp-t">${full.length>1?`Biggest category each year: ${full.map(y=>`<b>${y}</b> ${esc(lead(y).toLowerCase().replace('persian','Persian'))}`).join(' · ')}. `:''}Tap a year or a category to see the books.</p>`}
+  el('evoNote').textContent=`Shows the ${D.length} of ${BOOKS.length} finished books that have a finish date.`;
+  el('evoTable').innerHTML=`<thead><tr><th>Year</th>${C.map(c=>`<th>${esc(c[0])}</th>`).join('')}<th>All</th></tr></thead><tbody>${Y.filter(y=>by(y).length).map(y=>`<tr><td>${y}</td>${C.map((c,i)=>`<td>${by(y).filter(b=>evoOf(b)===i).length||''}</td>`).join('')}<td>${by(y).length}</td></tr>`).join('')}</tbody>`;
+}
 </script>
 
 <!-- ═══════════════ CHATBOT ═══════════════ -->
